@@ -1,0 +1,8 @@
+# Verilator generated files
+obj_dir/
+
+# Simulation waveforms
+*.vcd
+
+# Log files
+*.log
